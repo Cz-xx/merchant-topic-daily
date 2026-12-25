@@ -1,0 +1,4 @@
+# 每日 08:00 生成选题日报（改成你的实际路径后 crontab -e 粘贴）
+# Daily 08:00 topic report (adjust paths, then paste via crontab -e)
+# Keenable helper 路径通过环境变量传入，key 由连接器安全存储管理，不进仓库。
+0 8 * * * KEENABLE_HELPER=$HOME/workspace/custom-connectors/custom.keenable/bin/keenable.py /usr/bin/python3 $HOME/workspace/projects/merchant-topic-daily/daily_report.py >> $HOME/workspace/projects/merchant-topic-daily/reports/cron.log 2>&1

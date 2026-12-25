@@ -1,0 +1,8 @@
+{
+  "keywords": ["厨房收纳 小户型", "桌面收纳 好物", "租房收纳 避坑", "家居收纳 神器"],
+  "competitor_keywords": ["厨房收纳 测评", "收纳盒 品牌 推荐"],
+  "watch_terms": ["收纳", "小户型", "租房", "避坑", "平价", "置物架", "收纳盒", "免打孔", "台面", "橱柜", "桌面", "宿舍", "神器", "扩容", "分类"],
+  "max_results_per_keyword": 8,
+  "output_dir": "reports",
+  "keenable_helper": ""
+}
